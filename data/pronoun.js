@@ -36,5 +36,14 @@ window.wordDataPronoun = [
     "PoS": "代名詞",
     "Japanese": "\n・I：私は、私が\n・my：私の、\n・me：私に(を)、\n・mine：私のもの\n・myself：私自身、自分自身",
     "eg": "\nI am Takashi.\nIt's mine."
+  },
+  {
+    "word": "you",
+    "pronoun-types": "人称代名詞",
+    "conjugation": "\n所有格：your\n目的格：you\n所有代名詞：yours\n再帰代名詞：yourself",
+    "pronunciation": "juː",
+    "PoS": "代名詞",
+    "Japanese": "\n・you：あなたは、あなたが\n・your：あなたの、\n・you：あなたに(を)、\n・yours：あなたのもの\n・yourself：あなた自身",
+    "eg": "\nYou are kind.\nDo it yourself."
   }
 ];
