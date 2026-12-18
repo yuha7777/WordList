@@ -29,5 +29,13 @@ window.wordDataNoun = [
     "PoS": "名詞",
     "Japanese": "\n・りんご",
     "eg": "\nI like eating apples.\nWhich do you want, apples or oranges?"
+  },
+  {
+    "word": "book",
+    "conjugation": "\n複数形:books",
+    "pronunciation": "bʊk",
+    "PoS": "名詞",
+    "Japanese": "\n・本",
+    "eg": "\nThis book is a history book.\nWhat kind of books do you want?"
   }
 ];
