@@ -221,5 +221,13 @@ window.wordDataVerb = [
     "conjugation": "\n過去形:sang\n三単現のs:sings\n現在分詞:singing\n過去分詞:sung",
     "Japanese": "\n・歌う、歌唱する\n・(鳥や虫が)鳴く、さえずる\n・(音楽やメロディを)奏でる、演奏する",
     "eg": "\nI sing in the choir.\nShe sang a beautiful song."
+  },
+  {
+    "word": "wear",
+    "PoS": "動詞",
+    "pronunciation": "wɛər",
+    "conjugation": "\n過去形:wore\n三単現のs:wears\n現在分詞:wearing\n過去分詞:worn",
+    "Japanese": "\n・身につける、着用する\n・髪型、ひげを整える\n・表情、雰囲気を浮かべている\n・すり減る、擦り切れる、長持ちする\n・疲れさせる、時間が経つ",
+    "eg": "\nHe wants to wear blue clothes.\nYou wore these clothes, right  ?"
   }
 ];
