@@ -228,6 +228,22 @@ window.wordDataVerb = [
     "pronunciation": "wɛər",
     "conjugation": "\n過去形:wore\n三単現のs:wears\n現在分詞:wearing\n過去分詞:worn",
     "Japanese": "\n・身につける、着用する\n・髪型、ひげを整える\n・表情、雰囲気を浮かべている\n・すり減る、擦り切れる、長持ちする\n・疲れさせる、時間が経つ",
-    "eg": "\nHe wants to wear blue clothes.\nYou wore these clothes, right  ?"
+    "eg": "\nHe wants to wear blue clothes.\nYou wore these clothes, right?"
+  },
+  {
+    "word": "skateboard",
+    "PoS": "動詞",
+    "pronunciation": "ˈskeɪtˌbɔːrd",
+    "conjugation": "\n過去形:skateboarded\n三単現のs:skateboards\n現在分詞:skateboarding\n過去分詞:skateboarded",
+    "Japanese": "\n・スケートボードに乗る\n・スケートボードをする、滑る\n・表情、雰囲気を浮かべている\n・スケートボードで遊ぶ",
+    "eg": "\nI can skateboard\nDo you like skateboarding?"
+  },
+  {
+    "word": "work",
+    "PoS": "動詞",
+    "pronunciation": "wɝːk",
+    "conjugation": "\n過去形:worked\n三単現のs:works\n現在分詞:working\n過去分詞:worked",
+    "Japanese": "\n・働く、作業する、勤める\n・(機械、システムなどが)動く、機能する\n・(薬、方法などが)聞く、うまくいく\n・(予定・条件が)都合がいい\n・(機械、人などを)動かす、働かせる",
+    "eg": "\nI'm working now!\nThis machine isn't working!"
   }
 ];
